@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.env
+.pytest_cache/
+.ruff_cache/
+.vscode/
+
+# Assessment docs
+TASK.pdf
+
+# Virtual environments
+.venv/
+
+# Exclude directories for data, tests and database
+data/
+chroma_db/
+tests/

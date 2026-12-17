@@ -1,0 +1,13 @@
+.venv/
+.env
+.git/
+__pycache__/
+.pytest_cache/
+data/
+corpus/
+manifest.json
+veltrix.db
+checkpoints.db
+chroma_db/
+notebook.ipynb
+tests/
